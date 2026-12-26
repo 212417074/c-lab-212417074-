@@ -23,8 +23,7 @@ double average(int sum, int n)
     if (n == 0) {
         return 0.0;
     }
-
-    return (double)sum / n;
+     return (double)sum / n;
 }
 
 /* ===== Level 2:分支 ===== */
